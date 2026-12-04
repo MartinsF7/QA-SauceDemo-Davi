@@ -1,0 +1,19 @@
+{
+  "name": "garantia-da-qualidade-de-software",
+  "version": "1.0.0",
+  "description": "Este projeto tem como objetivo aplicar conceitos de Garantia da Qualidade de Software por meio da automação de testes em uma aplicação web de demonstração.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  },
+  "directories": {
+    "test": "tests"
+  }
+}
